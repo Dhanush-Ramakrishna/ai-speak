@@ -1,0 +1,6 @@
+{
+  "name": "AI Speak",
+  "description": "An elegant AI-powered document reader, summary generator, and interactive voice assistant inspired by OxygenOS AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
